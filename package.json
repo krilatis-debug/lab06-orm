@@ -1,0 +1,19 @@
+{
+  "name": "lab06-orm",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "seed": "node src/seed.js",
+    "crud": "node src/crud.js",
+    "nplus1": "node src/nplus1.js",
+    "bench": "node src/bench.js",
+    "sqli": "node src/sqli.js",
+    "status": "node src/updateStatus.js"
+  },
+  "devDependencies": {
+    "prisma": "^6.0.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0"
+  }
+} 
